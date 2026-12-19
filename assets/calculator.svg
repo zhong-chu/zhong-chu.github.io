@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 264" fill="none">
   <defs>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.5" fill="#d5c5ec"/></pattern>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f6f2ff"/><stop offset="1" stop-color="#ece3fe"/></linearGradient>
     <linearGradient id="top" x2="1" y2="1"><stop stop-color="#9f7ddd"/><stop offset="1" stop-color="#7152b1"/></linearGradient>
   </defs>
-  <rect width="440" height="264" fill="url(#bg)"/><rect width="440" height="264" fill="url(#dots)"/>
   <g stroke-linecap="round" stroke-linejoin="round">
     <g transform="rotate(-7 179 133)">
       <rect x="77" y="52" width="213" height="163" rx="13" fill="#6737a6" opacity=".16"/>

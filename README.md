@@ -8,7 +8,7 @@
 
 - A 雾苔绿 `#DFE5DF`
 - B 烟雨蓝 `#DEE4E8`
-- C 暖陶灰 `#F5F1EB`
+- C 纯白 `#FFFFFF`
 - D 藕荷紫 `#E5E0E6`
 - E 灰玫瑰 `#EADDD9`
 - F 月岩灰 `#E3E3DF`
