@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 264" fill="none">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.5" fill="#bfd5ed"/></pattern>
+    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#eff7ff"/><stop offset="1" stop-color="#dfeeff"/></linearGradient>
+    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#669cf4"/><stop offset="1" stop-color="#275fc1"/></linearGradient>
+  </defs>
+  <rect width="440" height="264" fill="url(#base)"/><rect width="440" height="264" fill="url(#grid)"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#89ade3" stroke-width="3.4">
+      <path d="m-18 106 90 31 23-92 68 49 57-69 96 30 63 70 73-41M13 270l59-133 64 79 87-46 66 56 90-101 77 37M95 45 50-16m86 232-3 62m183-223 44-72m19 142 46 132M72 137l91-43 60 76 93-115m-27 171 44 60"/>
+      <path d="m-12 30 107 15 41 171 27-122 153-39-27 171 134 19M72 137l151 33 156-45" stroke-dasharray="5 9"/>
+    </g>
+    <g fill="#fff" stroke="#6d99db" stroke-width="4">
+      <circle cx="95" cy="45" r="10"/><circle cx="136" cy="216" r="12"/><circle cx="220" cy="25" r="7"/><circle cx="316" cy="55" r="14"/><circle cx="289" cy="226" r="8"/>
+    </g>
+    <g fill="url(#blue)" stroke="#fff" stroke-width="5"><circle cx="72" cy="137" r="18"/><circle cx="379" cy="125" r="14"/></g>
+    <path d="m256 170 68 66" stroke="#234d93" stroke-width="27"/>
+    <path d="m265 175 59 57" stroke="#5789db" stroke-width="12"/>
+    <circle cx="207" cy="122" r="79" fill="#4171b4" opacity=".16"/>
+    <circle cx="207" cy="116" r="78" fill="white" stroke="#2c599e" stroke-width="5"/>
+    <circle cx="207" cy="116" r="65" fill="#e4f2ff" stroke="#99bff3" stroke-width="3"/>
+    <path d="M153 115a55 55 0 0 1 55-54" stroke="white" stroke-width="7"/>
+    <path d="m175 117 22 23 42-48" stroke="#fff" stroke-width="26"/>
+    <path d="m175 117 22 23 42-48" stroke="#286cce" stroke-width="16"/>
+    <path d="M340 165v30m-15-15h30M114 116v16m-8-8h16" stroke="#f49b3f" stroke-width="6"/>
+  </g>
+</svg>

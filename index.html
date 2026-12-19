@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" id="top" data-layout="1" data-palette="C">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Zhong Chu, a second-year undergraduate majoring in Computer Science at Nanjing University’s Kuang Yaming Honors School. Exploring computer science through research and open-source projects.">
+  <title>Zhong Chu · Nanjing University</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="card classic">
+      <img src="assets/avatar.jpg" width="460" height="460" alt="Zhong Chu">
+      <div>
+        <h1>Zhong Chu</h1>
+        <p lang="en">Computer Science · Second-year undergraduate<br><a href="https://dii.nju.edu.cn/kym_en/">Kuang Yaming Honors School</a><br>Nanjing University</p>
+        <p lang="zh">计算机科学专业 · 大二<br><a href="https://dii.nju.edu.cn/">匡亚明学院</a><br>南京大学</p>
+        <div style="margin-top:20px">
+          <b lang="en">Email: </b><b lang="zh">邮箱：</b><a href="mailto:zc65755@gmail.com">zc65755@gmail.com</a><br>
+          <strong><a href="https://github.com/zhong-chu">GitHub</a></strong>
+        </div>
+      </div>
+    </div>
+    <div class="wrap bar">
+      <a class="brand serif" href="#top">Zhong Chu</a>
+      <nav>
+        <a class="serif-link" href="#about"><span lang="en"><span class="serif">About</span><span class="classic">Biography</span></span><span lang="zh">关于我</span></a>
+        <a href="#news"><span lang="en">News</span><span lang="zh">动态</span></a>
+        <a href="#projects"><span lang="en">Projects</span><span lang="zh">项目</span></a>
+      </nav>
+      <button hidden id="language" type="button"><span id="choice" lang="zh-Hans">中文</span></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="about">
+      <div class="bio">
+        <h1 class="serif">Zhong Chu</h1>
+        <h2 class="classic"><span lang="en">About Me</span><span lang="zh">关于我</span></h2>
+        <p lang="en">Hi! I’m a second-year undergraduate majoring in Computer Science at <a href="https://www.nju.edu.cn/en/">Nanjing University</a>’s <a href="https://dii.nju.edu.cn/kym_en/">Kuang Yaming Honors School</a>.</p>
+        <p lang="zh">我是<a href="https://www.nju.edu.cn/">南京大学</a><a href="https://dii.nju.edu.cn/">匡亚明学院</a>计算机科学专业的大二学生。</p>
+        <p lang="en">I’m exploring different areas of computer science to see what interests me most. I also build open-source tools for NJU students.</p>
+        <p lang="zh">我正在探索计算机科学的不同方向，寻找自己最感兴趣的领域。我也为南大的同学开发开源工具。</p>
+        <div class="contact serif">
+          <a href="https://github.com/zhong-chu">GitHub</a>
+          <a href="mailto:zc65755@gmail.com">zc65755@gmail.com</a>
+        </div>
+      </div>
+      <div class="portrait serif">
+        <img src="assets/avatar.jpg" alt="Zhong Chu" width="460" height="460">
+      </div>
+    </section>
+    <section id="news" aria-labelledby="updates">
+      <h2 id="updates"><span lang="en">News</span><span lang="zh">近期动态</span></h2>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-09" data-short="2026.09"><span lang="en">Sep 2026</span><span lang="zh">2026 年 9 月</span></time>
+          <span lang="en">Released <a href="https://github.com/zhong-chu/nju-gpa-excel-calculator/releases/tag/v1.1.0">NJU GPA Calculator v1.1.0</a> with semester filters and grade simulation.</span>
+          <span lang="zh">发布了<a href="https://github.com/zhong-chu/nju-gpa-excel-calculator/releases/tag/v1.1.0">南大 GPA 计算器 v1.1.0</a>，新增学期筛选和成绩模拟功能。</span>
+        </li>
+        <li>
+          <time datetime="2026-07" data-short="2026.07"><span lang="en">Jul 2026</span><span lang="zh">2026 年 7 月</span></time>
+          <span lang="en">Shared the code, data splits and results for <a href="#pasev">PASEV</a>, my study of false-premise questions.</span>
+          <span lang="zh">公开了假前提问题研究项目 <a href="#pasev">PASEV</a> 的代码、数据划分和实验结果。</span>
+        </li>
+      </ul>
+    </section>
+    <section id="projects" aria-labelledby="works">
+      <h2 id="works"><span lang="en">Selected projects</span><span lang="zh">精选项目</span></h2>
+      <article id="pasev">
+        <a class="thumb" href="https://github.com/zhong-chu/llm-false-premise-verification" aria-label="PASEV · GitHub"><img src="assets/verification.svg" width="440" height="264" alt=""></a>
+        <div>
+          <h3><a href="https://github.com/zhong-chu/llm-false-premise-verification"><span lang="en">PASEV: Premise-Aware Selective Evidence Verification</span><span lang="zh">PASEV：假前提感知的选择性证据验证</span></a></h3>
+          <p lang="en">PASEV checks a knowledge graph only when the model answers “yes” or gives an unclear response. On 360 false-premise questions from KG-FPQ, it checked 15 answers and got all 360 right.</p>
+          <p lang="zh">只有当模型回答“是”或答案无法解析时，PASEV 才会引入知识图谱中的证据来核实答案。在 KG-FPQ 的 360 道假前提判断题上，模型只查证了 15 道题，最终全部答对。</p>
+          <div class="links">
+            <a href="https://github.com/zhong-chu/llm-false-premise-verification"><span lang="en">Code</span><span lang="zh">代码</span></a>
+            <a href="https://github.com/zhong-chu/llm-false-premise-verification/blob/main/docs/experiment_design.md"><span lang="en">Method</span><span lang="zh">实验设计</span></a>
+            <details>
+              <summary><span lang="en">Results</span><span lang="zh">实验结果</span></summary>
+              <div class="data">
+                <table>
+                  <caption><span lang="en">KG-FPQ · Accuracy by question type</span><span lang="zh">KG-FPQ · 不同题型的准确率</span></caption>
+                  <thead><tr><th scope="col"><span lang="en">Test set</span><span lang="zh">测试集</span></th><th scope="col"><span lang="en">Direct</span><span lang="zh">直接回答</span></th><th scope="col">PASEV</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row"><span lang="en">False premise, main</span><span lang="zh">假前提 · 主实验</span></th><td>95.83%</td><td>100%</td></tr>
+                    <tr><th scope="row"><span lang="en">False premise, replication</span><span lang="zh">假前提 · 独立复现</span></th><td>95.00%</td><td>100%</td></tr>
+                    <tr><th scope="row"><span lang="en">True premise, paired</span><span lang="zh">真前提 · 配对实验</span></th><td>69.17%</td><td>69.17%</td></tr>
+                  </tbody>
+                </table>
+                <p lang="en">Each set contains 360 questions. With DeepSeek V4 Flash, the gain was limited to false-premise questions. Accuracy on the <a href="https://github.com/zhong-chu/llm-false-premise-verification/blob/main/results/kgfpq_mixed_results.md">paired true-premise questions</a> stayed the same.</p>
+                <p lang="zh">每组 360 题，使用 DeepSeek V4 Flash 测试。准确率提升仅出现在假前提问题上，<a href="https://github.com/zhong-chu/llm-false-premise-verification/blob/main/results/kgfpq_mixed_results.md">配对的真前提问题</a>准确率没有变化。</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </article>
+      <article id="gpa">
+        <a class="thumb" href="https://zhong-chu.github.io/nju-gpa-excel-calculator/" aria-label="NJU GPA Calculator"><img src="assets/calculator.svg" width="440" height="264" alt=""></a>
+        <div>
+          <h3><a href="https://zhong-chu.github.io/nju-gpa-excel-calculator/"><span lang="en">NJU GPA Calculator</span><span lang="zh">南大 GPA 计算器</span></a></h3>
+          <p lang="en">Drop in an Excel transcript from NJU, filter courses by semester or category, and see how changing a grade would affect your GPA. Your grades stay in your browser.</p>
+          <p lang="zh">拖入南大教服平台导出的 Excel 成绩单，按学期或课程性质筛选，模拟单科成绩变化对 GPA 的影响。成绩只在本机浏览器内处理。</p>
+          <div class="links">
+            <a href="https://zhong-chu.github.io/nju-gpa-excel-calculator/"><span lang="en">Try it</span><span lang="zh">在线使用</span></a>
+            <a href="https://github.com/zhong-chu/nju-gpa-excel-calculator"><span lang="en">Code</span><span lang="zh">代码</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Zhong Chu</span>
+    <a href="#top"><span lang="en">Back to top</span><span lang="zh">回到顶部</span></a>
+  </footer>
+</body>
+</html>
